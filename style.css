@@ -1,0 +1,161 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+html{
+    scroll-behavior: smooth;
+}
+.header{
+    width: 100vw;
+    height:20vh;
+    background-color: #1f2937;
+    display: flex;
+}
+.header h2{
+    margin: 50px;
+    color: white;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 40px;
+}
+.header strong , a{
+    font-size: 20px;
+    color: white;
+}
+.header strong{
+    margin-left: 60vw;
+    margin-top: 10vh;
+}
+.Scontent{
+    background-color: #1f2937;
+    position: relative;
+    width: 100vw;
+    height:60vh;
+}
+.Scontent div{
+    position: absolute;
+    top: 18vh;
+    left: 10vw;
+    width: 35vw;
+    font-size:20px;
+}
+.Scontent img{
+    position: absolute;
+    margin: 10px;
+    left: 70vw;
+    top: 5vh;
+}
+.Scontent button{
+    position: absolute;
+    top:45vh;
+    left: 10vw;
+    width:100px;
+    height: 30px;
+    border-radius: 5px;
+    font-size: 20px;
+    color: white;
+    background-color: #3882F6;
+    border-style: none;
+}
+.bcontent{
+    width: 100vw;
+    height: 60vh;
+    position: relative;
+}
+.bcontent h1{
+    position: absolute;
+    color: #1f2937;
+    top: 7vh;
+    left: 37vw;
+}
+.bcontent .box{
+    border: #3882F6 3px solid;
+    width: 150px;
+    height: 140px;
+    position: absolute;
+    top: 10vh;
+    border-radius: 8px;
+}
+.bcontent .container{
+    display: flex;
+    flex-direction: row;
+    gap: 250px;
+    position: absolute;
+    left: 15vw;
+    top: 8vh;
+}
+.bcontent p{
+    position: absolute;
+    width: 150px;
+    top: 35vh;
+    font-size: 17px;
+}
+.quote{
+    width:100vw;
+    height: 25vh;
+    font-size: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    position: relative;
+    background-color: #e5e7eb;
+}
+.quote h3{
+    position: absolute;
+    top: 5vh;
+    left: 7vw;
+}
+.quote strong{
+    position: absolute;
+    left: 70vw;
+    top: 15vh;
+    color: black
+}
+.login{
+    position: relative;
+    width: 70vw;
+    height: 22vh;
+    background-color: #3882F6;
+    color: white;
+    margin-left: 17vw;
+    margin-top: 8vh;
+    border-radius: 9px;
+}
+.login div{
+    font-size: 20px;
+    font-family: sans-serif;
+    width: 50vw;
+    height: 10vh;
+    position: absolute;
+    top: 7vh;
+    left: 5vw;
+}
+.login button{
+    width: 10vw;
+    height: 5vh;
+    background-color: #3882F6;
+    border: 2px solid white;
+    color: white;
+    font-size: 20px;
+    border-radius: 7px;
+    position: absolute;
+    left: 50vw;
+    top: 8vh;
+}
+footer{
+    width: 100vw;
+    height: 15vh;
+    background-color: #1f2937;
+    margin-top: 10vh;
+    font-size: 25px;
+    color: white;
+    position: relative;
+}
+footer h3{
+    position: absolute;
+    left: 45vw;
+    top: 2vh;
+}
+footer p{
+    position: absolute;
+    left: 40vw;
+    top:8vh;
+}
+
